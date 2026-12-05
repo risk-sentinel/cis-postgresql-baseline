@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "cis_postgresql_baseline",
+  "project_id": "a1589c1a-cff6-4297-9b14-b79d34e957a7"
+}
